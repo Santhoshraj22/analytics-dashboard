@@ -1,0 +1,126 @@
+.cards-section {
+    background-color: #000;
+    color: #fff;
+    text-align: center;
+    padding: 50px 60px;
+  
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 50px;
+      text-align: left;
+    }
+  
+    .cards-subtext {
+      color: #bbb;
+      font-size: 1rem;
+      margin-bottom: 60px;
+      text-align: left;
+    }
+  }
+  
+  .cards-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 40px;
+    flex-wrap: wrap;
+  }
+  
+ 
+  .card {
+    border-radius: 18px;
+    flex: 1;
+    min-width: 100px;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.6);
+    color: #fff;
+    text-align: left;
+    position: relative;
+    overflow: hidden;
+  
+    &:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 35px rgba(255, 255, 255, 0.1);
+    }
+  
+    .text-content {
+      width: 30%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+  
+      h3 {
+        font-size: 1.3rem;
+        font-weight: 600;
+        margin-bottom: 10px;
+      }
+  
+      p {
+        font-size: 0.95rem;
+        color: #e0e0e0;
+        line-height: 1.6;
+      }
+    }
+  
+    .image-content {
+      width: 70%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  
+      img {
+        width: 100%;
+        height: auto;
+        border-radius: 12px;
+        object-fit: contain;
+      }
+    }
+  }
+  
+
+  .card:nth-child(1) {
+    background: linear-gradient(180deg, #2e7d32, #1b5e20);
+  }
+  
+
+  .card:nth-child(2) {
+    background: linear-gradient(180deg, #512da8, #311b92);
+  }
+  
+  
+  .card:nth-child(3) {
+    background: linear-gradient(180deg, #b28900, #7b5e00);
+  }
+  
+
+  @media (max-width: 500px) {
+    .cards-container {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .card {
+      width: 90%;
+      flex-direction: column;
+      text-align: center;
+  
+      .text-content,
+      .image-content {
+        width: 100%;
+      }
+  
+      .image-content img {
+        width: 70%;
+      }
+  
+      .text-content {
+        margin-top: 15px;
+      }
+    }
+  }
+  
